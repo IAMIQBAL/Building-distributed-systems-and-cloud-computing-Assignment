@@ -1,0 +1,154 @@
+2026-12-09T16:53:36.731121615Z The files belonging to this database system will be owned by user "postgres".
+2026-12-09T16:53:36.731177673Z This user must also own the server process.
+2026-12-09T16:53:36.731181326Z 
+2026-12-09T16:53:36.742001981Z The database cluster will be initialized with locale "en_US.utf8".
+2026-12-09T16:53:36.742042404Z The default database encoding has accordingly been set to "UTF8".
+2026-12-09T16:53:36.742052199Z The default text search configuration will be set to "english".
+2026-12-09T16:53:36.742059738Z 
+2026-12-09T16:53:36.742065727Z Data page checksums are disabled.
+2026-12-09T16:53:36.742070336Z 
+2026-12-09T16:53:36.742075080Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+2026-12-09T16:53:36.752234399Z creating subdirectories ... ok
+2026-12-09T16:53:36.752347496Z selecting dynamic shared memory implementation ... posix
+2026-12-09T16:53:36.989675952Z selecting default max_connections ... 100
+2026-12-09T16:53:37.172619473Z selecting default shared_buffers ... 128MB
+2026-12-09T16:53:38.470234127Z selecting default time zone ... UTC
+2026-12-09T16:53:38.493636453Z creating configuration files ... ok
+2026-12-09T16:53:39.039728377Z running bootstrap script ... ok
+2026-12-09T16:53:40.640848814Z sh: locale: not found
+2026-12-09T16:53:40.640886232Z 2026-12-09 16:53:40.619 UTC [36] WARNING:  no usable system locales were found
+2026-12-09T16:53:43.191566773Z performing post-bootstrap initialization ... ok
+2026-12-09T16:53:46.976774150Z initdb: warning: enabling "trust" authentication for local connections
+2026-12-09T16:53:46.976803455Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+2026-12-09T16:53:46.976817345Z syncing data to disk ... ok
+2026-12-09T16:53:46.976819489Z 
+2026-12-09T16:53:46.978775725Z 
+2026-12-09T16:53:46.978798963Z Success. You can now start the database server using:
+2026-12-09T16:53:46.978800904Z 
+2026-12-09T16:53:46.978802718Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+2026-12-09T16:53:46.978808731Z 
+2026-12-09T16:53:47.263199478Z waiting for server to start....2026-12-09 16:53:47.262 UTC [42] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-12-09T16:53:47.274167866Z 2026-12-09 16:53:47.273 UTC [42] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+2026-12-09T16:53:47.327039513Z 2026-12-09 16:53:47.324 UTC [45] LOG:  database system was shut down at 2026-12-09 16:53:43 UTC
+2026-12-09T16:53:47.372600121Z 2026-12-09 16:53:47.371 UTC [42] LOG:  database system is ready to accept connections
+2026-12-09T16:53:47.460312268Z  done
+2026-12-09T16:53:47.460334763Z server started
+2026-12-09T16:53:47.878090075Z CREATE DATABASE
+2026-12-09T16:53:47.883349883Z 
+2026-12-09T16:53:47.883386295Z 
+2026-12-09T16:53:47.883393233Z /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+2026-12-09T16:53:47.883396479Z 
+2026-12-09T16:53:47.886837536Z waiting for server to shut down...2026-12-09 16:53:47.886 UTC [42] LOG:  received fast shutdown request
+2026-12-09T16:53:47.911080465Z .2026-12-09 16:53:47.902 UTC [42] LOG:  aborting any active transactions
+2026-12-09T16:53:47.932345671Z 2026-12-09 16:53:47.930 UTC [42] LOG:  background worker "logical replication launcher" (PID 48) exited with exit code 1
+2026-12-09T16:53:47.932543143Z 2026-12-09 16:53:47.931 UTC [43] LOG:  shutting down
+2026-12-09T16:53:47.949793362Z 2026-12-09 16:53:47.948 UTC [43] LOG:  checkpoint starting: shutdown immediate
+2026-12-09T16:53:49.040086879Z .2026-12-09 16:53:49.037 UTC [43] LOG:  checkpoint complete: wrote 935 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.355 s, sync=0.697 s, total=1.106 s; sync files=301, longest=0.016 s, average=0.003 s; distance=4355 kB, estimate=4355 kB; lsn=0/1949CE0, redo lsn=0/1949CE0
+2026-12-09T16:53:49.078385464Z 2026-12-09 16:53:49.076 UTC [42] LOG:  database system is shut down
+2026-12-09T16:53:49.118418561Z  done
+2026-12-09T16:53:49.118454692Z server stopped
+2026-12-09T16:53:49.122688672Z 
+2026-12-09T16:53:49.122748259Z PostgreSQL init process complete; ready for start up.
+2026-12-09T16:53:49.122754922Z 
+2026-12-09T16:53:49.222845842Z 2026-12-09 16:53:49.217 UTC [1] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-12-09T16:53:49.222874479Z 2026-12-09 16:53:49.219 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-09T16:53:49.222877168Z 2026-12-09 16:53:49.219 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-09T16:53:49.264059049Z 2026-12-09 16:53:49.246 UTC [1] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+2026-12-09T16:53:49.279413632Z 2026-12-09 16:53:49.278 UTC [58] LOG:  database system was shut down at 2026-12-09 16:53:49 UTC
+2026-12-09T16:53:49.328551786Z 2026-12-09 16:53:49.324 UTC [1] LOG:  database system is ready to accept connections
+2026-12-09T16:58:49.599180916Z 2026-12-09 16:58:49.592 UTC [56] LOG:  checkpoint starting: time
+2026-12-09T17:00:30.854130020Z 2026-12-09 17:00:30.851 UTC [5366] FATAL:  sorry, too many clients already
+2026-12-09T17:00:30.854417273Z 2026-12-09 17:00:30.854 UTC [5476] FATAL:  sorry, too many clients already
+2026-12-09T17:00:30.858792018Z 2026-12-09 17:00:30.858 UTC [5394] FATAL:  sorry, too many clients already
+2026-12-09T17:00:30.975694528Z 2026-12-09 17:00:30.884 UTC [5439] FATAL:  sorry, too many clients already
+2026-12-09T17:00:30.975731250Z 2026-12-09 17:00:30.908 UTC [5361] FATAL:  sorry, too many clients already
+2026-12-09T17:00:30.975739260Z 2026-12-09 17:00:30.915 UTC [5443] FATAL:  sorry, too many clients already
+2026-12-09T17:00:30.975746715Z 2026-12-09 17:00:30.937 UTC [5433] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.019278190Z 2026-12-09 17:00:30.966 UTC [5436] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.019291629Z 2026-12-09 17:00:30.981 UTC [5364] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.019298247Z 2026-12-09 17:00:30.993 UTC [5421] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.019301412Z 2026-12-09 17:00:31.003 UTC [5487] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.053945211Z 2026-12-09 17:00:31.052 UTC [5464] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.063828343Z 2026-12-09 17:00:31.057 UTC [5475] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.063837800Z 2026-12-09 17:00:31.059 UTC [5435] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.063840669Z 2026-12-09 17:00:31.059 UTC [5454] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.114858013Z 2026-12-09 17:00:31.105 UTC [5382] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.116879114Z 2026-12-09 17:00:31.113 UTC [5465] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.116905472Z 2026-12-09 17:00:31.114 UTC [5400] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.127451732Z 2026-12-09 17:00:31.124 UTC [5419] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.168628057Z 2026-12-09 17:00:31.138 UTC [5463] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.168668572Z 2026-12-09 17:00:31.140 UTC [5448] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.168673867Z 2026-12-09 17:00:31.149 UTC [5474] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.168678796Z 2026-12-09 17:00:31.158 UTC [5480] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.177873343Z 2026-12-09 17:00:31.172 UTC [5442] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.196589380Z 2026-12-09 17:00:31.184 UTC [5420] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.296074611Z 2026-12-09 17:00:31.205 UTC [5451] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.296112657Z 2026-12-09 17:00:31.230 UTC [5386] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.296122827Z 2026-12-09 17:00:31.242 UTC [5460] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.296128850Z 2026-12-09 17:00:31.245 UTC [5369] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.296134558Z 2026-12-09 17:00:31.252 UTC [5462] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.296139860Z 2026-12-09 17:00:31.290 UTC [5381] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.296145376Z 2026-12-09 17:00:31.291 UTC [5482] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.368987238Z 2026-12-09 17:00:31.321 UTC [5450] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.369023905Z 2026-12-09 17:00:31.327 UTC [5440] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.369030951Z 2026-12-09 17:00:31.342 UTC [5498] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.369036802Z 2026-12-09 17:00:31.359 UTC [5471] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.395496083Z 2026-12-09 17:00:31.391 UTC [5444] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.432466328Z 2026-12-09 17:00:31.406 UTC [5383] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.438084914Z 2026-12-09 17:00:31.422 UTC [5387] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.477092738Z 2026-12-09 17:00:31.454 UTC [5481] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.486408390Z 2026-12-09 17:00:31.466 UTC [5499] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.568528082Z 2026-12-09 17:00:31.180 UTC [5488] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.642970856Z 2026-12-09 17:00:31.638 UTC [5469] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.769140205Z 2026-12-09 17:00:31.754 UTC [5426] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.782383884Z 2026-12-09 17:00:31.770 UTC [5446] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.782392724Z 2026-12-09 17:00:31.779 UTC [5468] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.857526711Z 2026-12-09 17:00:31.840 UTC [5453] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.892471359Z 2026-12-09 17:00:31.876 UTC [5449] FATAL:  sorry, too many clients already
+2026-12-09T17:00:31.955318883Z 2026-12-09 17:00:31.761 UTC [5479] FATAL:  sorry, too many clients already
+2026-12-09T17:01:20.175033000Z 2026-12-09 17:01:20.163 UTC [5617] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:20.175100718Z 2026-12-09 17:01:20.163 UTC [5617] DETAIL:  Key (vals)=(200006) already exists.
+2026-12-09T17:01:20.175110858Z 2026-12-09 17:01:20.163 UTC [5617] STATEMENT:  INSERT INTO numbers (vals) VALUES (200006);
+2026-12-09T17:01:20.194416955Z 2026-12-09 17:01:20.178 UTC [5619] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:20.194468639Z 2026-12-09 17:01:20.178 UTC [5619] DETAIL:  Key (vals)=(200006) already exists.
+2026-12-09T17:01:20.194483721Z 2026-12-09 17:01:20.178 UTC [5619] STATEMENT:  INSERT INTO numbers (vals) VALUES (200006);
+2026-12-09T17:01:21.166739051Z 2026-12-09 17:01:21.150 UTC [5630] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:21.166789011Z 2026-12-09 17:01:21.150 UTC [5630] DETAIL:  Key (vals)=(200012) already exists.
+2026-12-09T17:01:21.168326700Z 2026-12-09 17:01:21.150 UTC [5630] STATEMENT:  INSERT INTO numbers (vals) VALUES (200012);
+2026-12-09T17:01:21.385890044Z 2026-12-09 17:01:21.384 UTC [5635] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:21.385925504Z 2026-12-09 17:01:21.384 UTC [5635] DETAIL:  Key (vals)=(200014) already exists.
+2026-12-09T17:01:21.385932026Z 2026-12-09 17:01:21.384 UTC [5635] STATEMENT:  INSERT INTO numbers (vals) VALUES (200014);
+2026-12-09T17:01:21.640337923Z 2026-12-09 17:01:21.638 UTC [5638] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:21.640376869Z 2026-12-09 17:01:21.638 UTC [5638] DETAIL:  Key (vals)=(200016) already exists.
+2026-12-09T17:01:21.640381915Z 2026-12-09 17:01:21.638 UTC [5638] STATEMENT:  INSERT INTO numbers (vals) VALUES (200016);
+2026-12-09T17:01:21.824877289Z 2026-12-09 17:01:21.818 UTC [5641] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:21.824910331Z 2026-12-09 17:01:21.818 UTC [5641] DETAIL:  Key (vals)=(200018) already exists.
+2026-12-09T17:01:21.824912708Z 2026-12-09 17:01:21.818 UTC [5641] STATEMENT:  INSERT INTO numbers (vals) VALUES (200018);
+2026-12-09T17:01:21.824914581Z 2026-12-09 17:01:21.818 UTC [5642] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:21.824916410Z 2026-12-09 17:01:21.818 UTC [5642] DETAIL:  Key (vals)=(200018) already exists.
+2026-12-09T17:01:21.824918160Z 2026-12-09 17:01:21.818 UTC [5642] STATEMENT:  INSERT INTO numbers (vals) VALUES (200018);
+2026-12-09T17:01:22.459208680Z 2026-12-09 17:01:22.457 UTC [5654] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:22.459243609Z 2026-12-09 17:01:22.457 UTC [5654] DETAIL:  Key (vals)=(200024) already exists.
+2026-12-09T17:01:22.459249912Z 2026-12-09 17:01:22.457 UTC [5654] STATEMENT:  INSERT INTO numbers (vals) VALUES (200024);
+2026-12-09T17:01:22.676008841Z 2026-12-09 17:01:22.670 UTC [5659] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:22.676022246Z 2026-12-09 17:01:22.670 UTC [5659] DETAIL:  Key (vals)=(200026) already exists.
+2026-12-09T17:01:22.676030293Z 2026-12-09 17:01:22.670 UTC [5659] STATEMENT:  INSERT INTO numbers (vals) VALUES (200026);
+2026-12-09T17:01:23.191134218Z 2026-12-09 17:01:23.183 UTC [5667] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:23.191181059Z 2026-12-09 17:01:23.183 UTC [5667] DETAIL:  Key (vals)=(200030) already exists.
+2026-12-09T17:01:23.191187361Z 2026-12-09 17:01:23.183 UTC [5667] STATEMENT:  INSERT INTO numbers (vals) VALUES (200030);
+2026-12-09T17:01:23.191191860Z 2026-12-09 17:01:23.186 UTC [5668] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:23.191196744Z 2026-12-09 17:01:23.186 UTC [5668] DETAIL:  Key (vals)=(200030) already exists.
+2026-12-09T17:01:23.191207997Z 2026-12-09 17:01:23.186 UTC [5668] STATEMENT:  INSERT INTO numbers (vals) VALUES (200030);
+2026-12-09T17:01:23.507050212Z 2026-12-09 17:01:23.502 UTC [5670] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:23.507072048Z 2026-12-09 17:01:23.502 UTC [5670] DETAIL:  Key (vals)=(200032) already exists.
+2026-12-09T17:01:23.507074438Z 2026-12-09 17:01:23.502 UTC [5670] STATEMENT:  INSERT INTO numbers (vals) VALUES (200032);
+2026-12-09T17:01:23.526872551Z 2026-12-09 17:01:23.525 UTC [5672] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:23.526906096Z 2026-12-09 17:01:23.525 UTC [5672] DETAIL:  Key (vals)=(200032) already exists.
+2026-12-09T17:01:23.526908856Z 2026-12-09 17:01:23.525 UTC [5672] STATEMENT:  INSERT INTO numbers (vals) VALUES (200032);
+2026-12-09T17:01:23.760393334Z 2026-12-09 17:01:23.756 UTC [5674] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:23.760440109Z 2026-12-09 17:01:23.756 UTC [5674] DETAIL:  Key (vals)=(200034) already exists.
+2026-12-09T17:01:23.760452552Z 2026-12-09 17:01:23.756 UTC [5674] STATEMENT:  INSERT INTO numbers (vals) VALUES (200034);
+2026-12-09T17:01:24.382399529Z 2026-12-09 17:01:24.380 UTC [5683] ERROR:  duplicate key value violates unique constraint "numbers_pkey"
+2026-12-09T17:01:24.382424779Z 2026-12-09 17:01:24.380 UTC [5683] DETAIL:  Key (vals)=(200038) already exists.
+2026-12-09T17:01:24.382427178Z 2026-12-09 17:01:24.380 UTC [5683] STATEMENT:  INSERT INTO numbers (vals) VALUES (200038);
+2026-12-09T17:03:21.265143384Z 2026-12-09 17:03:21.259 UTC [56] LOG:  checkpoint complete: wrote 2819 buffers (17.2%); 0 WAL file(s) added, 0 removed, 1 recycled; write=269.227 s, sync=2.098 s, total=271.667 s; sync files=897, longest=0.021 s, average=0.003 s; distance=13463 kB, estimate=13463 kB; lsn=0/26C1EC8, redo lsn=0/266FBC8
