@@ -9,4 +9,4 @@ COPY app.py .
 
 EXPOSE 9999
 
-CMD ["hypercorn", "--bind", "0.0.0.0:9999", "app:app"]
+CMD ["python", "app.py"]
